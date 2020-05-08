@@ -1,4 +1,3 @@
-## GUI
 1. Designing Source-Detector Geometry
 2. Registering Probe to Head Surface
 3. Getting MNI coordinates of Probe Projection to Brain Surface
