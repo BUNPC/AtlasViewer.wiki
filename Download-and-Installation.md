@@ -19,7 +19,7 @@ To download go to the [AtlasViewer home page](https://github.com/BUNPC/AtlasView
 ## Installing and running AtlasViewer if you have Matlab:
 Open Matlab and change the current folder to the AtlasViewer root folder that you downloaded. In the command window, type
 
-`setpaths`  
+<pre> >> setpaths</pre>
 
 This will set all the required Matlab search paths for AtlasViewer. Note: this step should be done every time a new Matlab session is started.  
 At this point you should be ready to start AtlasViewer from the Matlab command window.  
