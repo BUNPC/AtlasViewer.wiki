@@ -10,7 +10,7 @@ To begin creating a new probe design, from the AtlasViewer GUI, click **Tool--> 
 This will launch a separate GUI, called SDgui, for creating SD files. If the user does not have a previous probe design to work from, clicking cancel in the “Open SD file” pop-up window will launch SDgui without any preloaded information (as shown in the following figure). If working from a previous design or a work in progress, then navigate to the appropriate *.SD file using this interface or use “File → Open” from the SDgui menu bar.
 <br></br>
 <br></br>
-<img src="images/CreateSD/SDgui.png" width="800">
+<img src="images/CreateSD/SDgui.PNG" width="800">
 <br></br>
 <br></br>
 As shown in the figure, SDgui consists of a number of tables to the left-hand side, file and wavelength controls at the bottom and a large graphical representation of the probe in the upper-right (the probe graph).  
