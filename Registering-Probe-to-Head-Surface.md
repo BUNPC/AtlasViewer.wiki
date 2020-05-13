@@ -8,7 +8,7 @@ Here we use the test.SD file that has been designed in the [Designing SD page](h
 <br></br>
 <br></br>
 ## Register Probe to Surface: 
-Once a probe design is loaded into AtlasViewer, click “**Register Probe to Surface**” and wait for the process to complete. This may take a few seconds as it runs through a refinement process that finds a minimum energy configuration for the spring geometries after locking the anchor points in place. More details about the process could be found in this paper (https://dx.doi.org/10.1117/1.NPh.2.2.020801). After the process, the probe will be positioned onto the head in a manner that closely approximates the distances specified by the spring connections. Using the rotate/zoom axes buttons allows the atlas head to be rotated and magnified to facilitate viewing the resulting probe registration.
+Once a probe design is loaded into AtlasViewer, click “**Register Probe to Surface**” and wait for the process to complete. This may take a few seconds as it runs through a refinement process that finds a minimum energy configuration for the spring geometries after locking the anchor points in place. More details about the process could be found in this paper https://dx.doi.org/10.1117/1.NPh.2.2.020801. After the process, the probe will be positioned onto the head in a manner that closely approximates the distances specified by the spring connections. Using the rotate/zoom axes buttons allows the atlas head to be rotated and magnified to facilitate viewing the resulting probe registration.
 <br></br>
 <br></br>
 <img src="images/RegisterProbe/RegisterProbe2Surface.png" width="800">
