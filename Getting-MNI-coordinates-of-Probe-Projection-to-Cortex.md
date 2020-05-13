@@ -10,7 +10,7 @@ After a probe has been [registered to the surface](https://github.com/BUNPC/Atla
 Click the “**Curr Subject Optodes**” in the pop-up window. The vectors perpendicular to the surface at the optodes will then appear. The location where each of these vectors meets the cortical surface will then appear in a popup window, shown in the following figures.
 <br></br>
 <br></br>
-<img src="images/GetMNI/SelectProjectType.png" width="300">
+<img src="images/GetMNI/SelectProjectType.png" width="200">
 <br></br>
 <br></br>
 <br></br>
@@ -21,7 +21,7 @@ Click the “**Curr Subject Optodes**” in the pop-up window. The vectors perpe
 Similarly, clicking the “**Curr Subject Channels**” in the pop-up window will draw a vector perpendicular to the surface at the midpoint of each SD pair, and get the table containing the channel coordinates in the Monte Carlo space, channel position in the standard MNI coordinate space, and a label assignment for the corresponding brain region defined by the “Automated Anatomical Labeling” (AAL) in [https://doi.org/10.1006/nimg.2001.0978](https://doi.org/10.1006/nimg.2001.0978).
 <br></br>
 <br></br>
-<img src="images/GetMNI/SelectProjectType2.png" width="300">
+<img src="images/GetMNI/SelectProjectType2.png" width="200">
 <br></br>
 <br></br>
 <br></br>
