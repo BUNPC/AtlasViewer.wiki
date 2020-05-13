@@ -1,5 +1,5 @@
 1. [Designing Source-Detector Geometry](https://github.com/BUNPC/AtlasViewer/wiki/Designing-Source-Detector-Geometry)
-2. Registering Probe to Head Surface
+2. [Registering Probe to Head Surface](https://github.com/BUNPC/AtlasViewer/wiki/Registering-Probe-to-Head-Surface)
 3. Getting MNI coordinates of Probe Projection to Brain Surface
 4. [Importing Subject-Specific Anatomy](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Importing_Subject-Specific_Anatomy_Importing)
 5. Transforming Head to Digitized Points Space
