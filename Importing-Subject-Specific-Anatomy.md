@@ -23,9 +23,10 @@ After the File menu selection, AtlasViewer looks for NIFTI (usually with a .nii 
 
 Note that it is okay to leave most components blank if files for those components are unavailable. The ONLY exceptions are the non-optional components of head and brain volumes. Without the head and brain volumes files the import process will fail.  
 
-The example in the following figures shows the file selections for a children's subject. 
+The example in the following figures shows the file selections for a child subject. 
 <br></br>
 <img src="images/ImportMRI/AnatomicalSettings2.png" width="600">
+<br></br>
 <br></br>
 4. When satisfied with the file selections, click the SUBMIT button to start the import process.
 
@@ -34,6 +35,7 @@ NOTE: AtlasViewer can detect the presence of an already generated segmentation f
 5. After the anatomical files for AtlasViewer are generated, AtlasViewer asks if the user wants to select the basic reference points Nz, Iz, LPA, RPA, and Cz. It brings up the **Find Refpts GUI** if the user clicks OK (instead of Cancel).
 <br></br>
 <img src="images/ImportMRI/AfterImport.png" width="600">
+<br></br>
 <br></br>
 
 6. The Find Ref Points GUI displays in red text R and L markings indicating which side of the head is left and which is right based on the direction cosines from the NIFTI headers, as shown in the following figure.
@@ -48,10 +50,12 @@ BUT once the user finishes selecting the reference points in Find Ref Points GUI
 <br></br>
 <img src="images/ImportMRI/SelectRefPoints.png" width="800">
 <br></br>
+<br></br>
 
 8. When all 5 reference points have been selected, click DONE to save as in the figure below.
 <br></br>
 <img src="images/ImportMRI/FiveRefPoints.PNG" width="800">
+<br></br>
 <br></br>
 
 9. After clicking DONE, a pop-up window will appear and ask if you want to generate the EEG 10-5 reference points. Click OK to generate 10-5 reference points.
@@ -66,7 +70,8 @@ After successfully importing MRI anatomy in AtlasViewer, the user could import a
 2. Select the exiting SD file or the SD file designed in SDgui. 
 3. Click the “**Register Probe to Surface**” button.
 4. Click to “**Left**” under the Rotate/Zoom Axes panel or rotate the head to visualize the probe.
-5. Unclick “**Hide measurement list**” and click “**Show srcs/dets**” in the Probe panel. Then the probe would be displayed on the true subject anatomy.   
+5. Unclick “**Hide measurement list**” and click “**Show srcs/dets**” in the Probe panel. Then the probe would be displayed on the true subject anatomy.
+<br></br>   
 <img src="images/ImportMRI/ImportProbe.png" width="800">
 <br></br>
 <img src="images/ImportMRI/VisualizeProbe.png" width="800">
