@@ -16,7 +16,7 @@ This tool will then calculate an ellipsoid that matches these dimensions to esta
 BUT this approach can be problematic because of the challenge in accurately measuring the distances and because it assumes an ellipsoid shape for the head. Alternatively, more accurate registration of the atlas to the subject can be achieved using a three-dimensional (3-D) digitization system. In this case, the user can import measurements of the coordinates of these five 10-20 reference points on a given subject. AtlasViewer requires these coordinates to be specified in a **digpts.txt** file. An example of the text file is shown in the following figure.
 <br></br>
 <br></br>
-<img src="images/Digpts/Digpts01.png" width="300">
+<img src="images/Digpts/Digpts01.png" width="280">
 <img src="images/Digpts/Digpts02.PNG" width="260">
 <br></br>
 <br></br>
