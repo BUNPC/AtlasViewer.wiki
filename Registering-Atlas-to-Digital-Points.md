@@ -8,7 +8,7 @@ The atlas can be registered to a specific head size using the menu item “**Too
 This will cause a dialog box (see the following figure) to open up and ask for head circumference, distance from nasion (Nz) to inion (Iz), and distance from left auricular (A1) to right auricular (A2) as measured along the scalp surface of the subject using a tape measure in centimeter units. 
 <br></br>
 <br></br>
-<img src="images/Digpts/HeadSizePara.PNG" width="300">
+<img src="images/Digpts/HeadSizePara.PNG" width="250">
 <br></br>
 <br></br>
 This tool will then calculate an ellipsoid that matches these dimensions to establish the coordinates of 10-20 reference points Iz, Nz, vertex or central zero (Cz), A1, and A2. The atlas is then registered to these five 10-20 reference points using an affine transformation.  
