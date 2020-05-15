@@ -2,7 +2,7 @@
 2. [Registering Probe to Head Surface](https://github.com/BUNPC/AtlasViewer/wiki/Registering-Probe-to-Head-Surface)
 3. [Getting MNI coordinates of Probe Projection to Cortex](https://github.com/BUNPC/AtlasViewer/wiki/Getting-MNI-coordinates-of-Probe-Projection-to-Cortex)
 4. [Importing Subject-Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
-5. Transforming Head to Digitized Points Space
+5. [Registering Atlas to Digitized Points](https://github.com/BUNPC/AtlasViewer/wiki/Registering-Atlas-to-Digital-Points)
 6. Viewing Hb Concentration on Brain
 7. [Generating Sensitivity Forward Model using Monte Carlo Simulation](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Generating_Sensitivity_Forward_Model_using_Monte_Carlo_Simulation)
 8. Image Reconstruction
