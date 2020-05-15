@@ -1,11 +1,15 @@
 As head size can vary across subjects, it is important to consider whether or not different head sizes will change the cortical regions sampled by the probe geometry. In the above manuals, we described [designing a probe](https://github.com/BUNPC/AtlasViewer/wiki/Designing-Source-Detector-Geometry) and [registering it to the surface of an atlas head model](https://github.com/BUNPC/AtlasViewer/wiki/Registering-Probe-to-Head-Surface). Instead, the atlas can first be registered to a specific head size prior to registering the probe design to the surface of the atlas. This allows the user to determine whether changing the head size causes a significant variation in the cortical regions sampled by the probe geometry.  
 The atlas can be registered to a specific head size using the menu item “**Tool → Register Atlas to Head Size**.”
 <br></br>
+<br></br>
 <img src="images/Digpts/Reg2HeadSize.png" width="250">
+<br></br>
 <br></br>
 This will cause a dialog box (see the following figure) to open up and ask for head circumference, distance from nasion (Nz) to inion (Iz), and distance from left auricular (A1) to right auricular (A2) as measured along the scalp surface of the subject using a tape measure in centimeter units. 
 <br></br>
+<br></br>
 <img src="images/Digpts/HeadSizePara.PNG" width="300">
+<br></br>
 <br></br>
 This tool will then calculate an ellipsoid that matches these dimensions to establish the coordinates of 10-20 reference points Iz, Nz, vertex or central zero (Cz), A1, and A2. The atlas is then registered to these five 10-20 reference points using an affine transformation.  
 
@@ -13,7 +17,7 @@ BUT this approach can be problematic because of the challenge in accurately meas
 <br></br>
 <br></br>
 <img src="images/Digpts/Digpts01.png" width="300">
-<img src="images/Digpts/Digpts02.PNG" width="280">
+<img src="images/Digpts/Digpts02.PNG" width="260">
 <br></br>
 <br></br>
 In this sample digpts.txt file, the first five lines are required and define the positions of the five key reference points to determine the affine transformation from the atlas space to the digitized space of the subject. In the following lines, sources and detectors are defined in the same 3-D space as the reference points and are identified as s1, s2, and so on for sources and d1, d2, etc. for detectors.  
