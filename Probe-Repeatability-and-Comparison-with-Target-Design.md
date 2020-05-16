@@ -14,7 +14,7 @@ In this example as shown below, we have a ‘GroupA’ folder that contains the 
 <br></br>
 <img src="images/ProbeRepeatability/DigPoints.png" width="600">
 <br></br>
-<img src="images/ProbeRepeatability/Reg2Surface.png" width="600">
+<img src="images/ProbeRepeatability/Reg2Surface.png" width="500">
 <br></br>
 After that, save work for this subject using “File --> Save Viewer State". Then the atlasViewer.mat file will be generated and stored in the \GroupA\S1 folder.
 <br></br>
