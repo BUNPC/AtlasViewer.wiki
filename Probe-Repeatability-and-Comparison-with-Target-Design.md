@@ -78,7 +78,7 @@ The table shows the mean of the optode positions and can be copied to the operat
 9. Click “**Tools --> Probe Placement Variation**” again and select the “**Probe fabrication error**” option. NOTE that you could do this step if you are in the same AtlasViewer session.  Otherwise if starting a new AtlasViewer session, you need to repeat the step 6 (i.e., import SD file and register probe to surface) before this step.
 <br></br>
 <br></br>
-<img src="images/ProbeRepeatability/SecondOption.PNG" width="300">
+<img src="images/ProbeRepeatability/SecondOption.png" width="300">
 <br></br>
 <br></br>
 
