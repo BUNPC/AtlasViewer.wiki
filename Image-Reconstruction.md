@@ -5,7 +5,7 @@ A group-level directory folder should contain a subfolder for each subject, the 
 In this example as shown below, we have a group folder that contains the Probe.SD file, groupResult.mat file, Subj1 subfolder, and Subj2 subfolder. Each subfolder has a digpt.txt file containing 3D coordinates of all sources, all detectors and five landmarks, also contains an atlasViewer.mat file and NIRS data file (i.e., subj1.nirs and subj2.nirs).
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/FolderStructure.PNG" width="300">
+<img src="images/ImageReconstruction/FolderStructure.PNG" width="500">
 <br></br>
 <br></br>
 
@@ -25,7 +25,7 @@ In this example as shown below, we have a group folder that contains the Probe.S
 Go to **Tools --> Register Atlas to Dig Points**, then click the **Register Probe to Surface**.  
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/Register.png" width="800">
+<img src="images/ImageReconstruction/Register.png" width="900">
 <br></br>
 <br></br>
 Go to **Forward Model --> Load Precalculated Profile**.
@@ -37,7 +37,7 @@ Go to **Forward Model --> Load Precalculated Profile**.
 Then go to **File --> Save Viewer State**. This will help AtlasViewer recognize the latest state, i.e., registered Atlas with sensitivity.
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/SaveViewerState.png" width="300">
+<img src="images/ImageReconstruction/SaveViewerState.png" width="250">
 <br></br>
 <br></br>
 (3) Go to **Subj2** from the Group Subject List window, and repeat the step (2) for Subj 2.  
@@ -78,10 +78,10 @@ Open Image Recon GUI using **Image Recon --> Image Recon GUI**.
 The user could go the Image Display dropdown menu to switch between HbO Recon/ HbR Recon. The user could also uncheck the “Head” radio button, hide probe, and hide measurement list to get a better view. 
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/DisplayHbORecon.png" width="600">
+<img src="images/ImageReconstruction/DisplayHbORecon.png" width="800">
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/DisplayHbRRecon.png" width="600">
+<img src="images/ImageReconstruction/DisplayHbRRecon.png" width="800">
 <br></br>
 <br></br>
 
@@ -98,14 +98,14 @@ The user could go the Image Display dropdown menu to switch between HbO Recon/ H
 (3) Load sensitivity profile using the menu **Forward Model --> Load Precalculated Profile**.
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/LoadPreProfile2.png" width="300">
+<img src="images/ImageReconstruction/LoadPreProfile2.png" width="400">
 <br></br>
 <br></br>
 
 (4) Go to the menu **File --> Save Viewer State**.
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/SaveViewerState2.png" width="300">
+<img src="images/ImageReconstruction/SaveViewerState2.png" width="250">
 <br></br>
 <br></br>
 
@@ -119,15 +119,15 @@ The user could go the Image Display dropdown menu to switch between HbO Recon/ H
 (6) After that, the HbO Recon/ HbR Recon, OR the Sensitivity result for group could be displayed from the **Image Display** dropdown menu.
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/DisplayGroupHbO.png" width="600">
+<img src="images/ImageReconstruction/DisplayGroupHbO.png" width="800">
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/DisplayGroupSensitivity.png" width="600">
+<img src="images/ImageReconstruction/DisplayGroupSensitivity.png" width="800">
 <br></br>
 <br></br>
 
 ## Display HbO/HbR Overlay:
-Before displaying HbO/HbR overlay, please first make sure to create groupResults.mat by analyzing your data using [HOMER] (https://github.com/BUNPC/Homer3).  
+Before displaying HbO/HbR overlay, please first make sure to create groupResults.mat by analyzing your data using [HOMER](https://github.com/BUNPC/Homer3).  
 
 (1) Go to the folder you have the groupResults.mat file (i.e., the Group directory folder in this example) and launch AtlasViewerGUI.  
 
@@ -161,7 +161,7 @@ If the user has already done the above steps,
 (3) The localization error results will be displayed, as shown below. Then set the colormap threshold to [0 15].
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/DisplayLocalizationError.png" width="800">
+<img src="images/ImageReconstruction/DisplayLocalizationError.png" width="900">
 <br></br>
 <br></br>
 The user could go the Image Display dropdown menu and choose **Resolution** to view the resolution results.
@@ -175,7 +175,7 @@ The user could go the Image Display dropdown menu and choose **Resolution** to v
 After displaying the above images, the user could copy and save these figures using the **Copy Image** button. 
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/CopyImage.PNG" width="600">
+<img src="images/ImageReconstruction/CopyImage.PNG" width="800">
 <br></br>
 <br></br>
 
