@@ -37,7 +37,7 @@ Go to **Forward Model --> Load Precalculated Profile**.
 Then go to **File --> Save Viewer State**. This will help AtlasViewer recognize the latest state, i.e., registered Atlas with sensitivity.
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/SaveViewerState.png" width="250">
+<img src="images/ImageReconstruction/SaveViewerState.png" width="200">
 <br></br>
 <br></br>
 (3) Go to **Subj2** from the Group Subject List window, and repeat the step (2) for Subj 2.  
@@ -105,7 +105,7 @@ The user could go the Image Display dropdown menu to switch between HbO Recon/ H
 (4) Go to the menu **File --> Save Viewer State**.
 <br></br>
 <br></br>
-<img src="images/ImageReconstruction/SaveViewerState2.png" width="250">
+<img src="images/ImageReconstruction/SaveViewerState2.png" width="200">
 <br></br>
 <br></br>
 
