@@ -38,20 +38,20 @@ Once the SD file is saved, the grommet identifiers for sources, detectors, and d
 In the above example, the SD probe consists of 15 sources, 31 detectors, and 4 dummy optodes. Each grommet identifier that you chose from SDgui is stored in the corresponding cell array, as shown in the following figures. 
 * Grommet types of Sources
 <br></br>
-<img src="images/GrommetType/SrcGrommetType.PNG" width="200">
+<img src="images/GrommetType/SrcGrommetType.PNG" width="160">
 <br></br>
 <br></br>
 
 * Grommet types of Detectors
 <br></br>
-<img src="images/GrommetType/DetGrommetType.PNG" width="200">
+<img src="images/GrommetType/DetGrommetType.PNG" width="160">
 <br></br>
-<img src="images/GrommetType/DetGrommetType2.PNG" width="200">
+<img src="images/GrommetType/DetGrommetType2.PNG" width="160">
 <br></br>
 <br></br>
 
 * Grommet types of Dummy optodes
 <br></br>
-<img src="images/GrommetType/DummyGrommetType.PNG" width="200">
+<img src="images/GrommetType/DummyGrommetType.PNG" width="160">
 <br></br>
 <br></br>
