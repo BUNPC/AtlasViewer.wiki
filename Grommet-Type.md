@@ -9,7 +9,7 @@ Beside the default grommet type “None” for sources and detectors, there are 
 Information about these identifiers is listed in the table below. 
 <br></br>
 <br></br>
-<img src="images/GrommetType/Info.PNG" width="500">
+<img src="images/GrommetType/Info.PNG" width="400">
 <br></br>
 <br></br>
 You could choose the desired grommet identifier for each source and detector OR leave it as default “None.”
@@ -38,20 +38,20 @@ Once the SD file is saved, the grommet identifiers for sources, detectors, and d
 In the above example, the SD probe consists of 15 sources, 31 detectors, and 4 dummy optodes. Each grommet identifier that you chose from SDgui is stored in the corresponding cell array, as shown in the following figures. 
 * Grommet types of Sources
 <br></br>
-<img src="images/GrommetType/SrcGrommetType.PNG" width="300">
+<img src="images/GrommetType/SrcGrommetType.PNG" width="200">
 <br></br>
 <br></br>
 
 * Grommet types of Detectors
 <br></br>
-<img src="images/GrommetType/DetGrommetType.PNG" width="300">
+<img src="images/GrommetType/DetGrommetType.PNG" width="200">
 <br></br>
-<img src="images/GrommetType/DetGrommetType2.PNG" width="300">
+<img src="images/GrommetType/DetGrommetType2.PNG" width="200">
 <br></br>
 <br></br>
 
 * Grommet types of Dummy optodes
 <br></br>
-<img src="images/GrommetType/DummyGrommetType.PNG" width="300">
+<img src="images/GrommetType/DummyGrommetType.PNG" width="200">
 <br></br>
 <br></br>
