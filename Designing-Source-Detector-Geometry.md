@@ -39,7 +39,10 @@ We will begin by placing a source at (0, 0, 0). To do this, enter a “0” in t
 <img src="images/CreateSD/AddSourceDetector.png" width="800">
 <br></br>
 <br></br>
-Note that both millimeters and centimeters can be used in this interface, but when the file is saved the software will ask which units were used and convert them to millimeters, the preferred length unit for AtlasViewer.  
+
+After creating the sources and detectors in SDgui, the user could choose the identifiers for different types of optodes from the **Grommet Type** dropdown menu. It would be useful for customized 3D-print caps. Please see [this page](https://github.com/BUNPC/AtlasViewer/wiki/Grommet-Type) for more details. 
+
+NOTE that both millimeters and centimeters can be used in this interface, but when the file is saved the software will ask which units were used and convert them to millimeters, the preferred length unit for AtlasViewer.  
 After the first detector is added, but before the second is entered, the aspect ratio of the graphical representation of the probe may temporarily look strange. This is normal and is a function of the auto scaling that takes place.
 <br></br>
 <br></br>
