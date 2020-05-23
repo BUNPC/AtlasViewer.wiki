@@ -9,7 +9,7 @@ Beside the default grommet type “None” for sources and detectors, there are 
 Information about these identifiers is listed in the table below. 
 <br></br>
 <br></br>
-<img src="images/GrommetType/Info.png" width="500">
+<img src="images/GrommetType/Info.PNG" width="500">
 <br></br>
 <br></br>
 You could choose the desired grommet identifier for each source and detector OR leave it as default “None.”
