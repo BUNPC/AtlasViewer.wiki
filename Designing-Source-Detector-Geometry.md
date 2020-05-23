@@ -43,7 +43,8 @@ Note that both millimeters and centimeters can be used in this interface, but wh
 After the first detector is added, but before the second is entered, the aspect ratio of the graphical representation of the probe may temporarily look strange. This is normal and is a function of the auto scaling that takes place.
 <br></br>
 <br></br>
-* **Create measurement channels**.  
+
+* **Create measurement channels**. 
 In order to do this, click on source number 1 in the probe graph and then on one of the two detectors. A green line will appear between this SD pair. Repeat this for the other SD pair to create the other measurement channel. To remove a channel, repeat the same operation and the channel between the SD pair will be removed. 
 <br></br>
 <br></br>
@@ -53,6 +54,7 @@ In order to do this, click on source number 1 in the probe graph and then on one
 Note that two sources or two detectors cannot be linked together in this way, as a channel cannot be created between two optodes of the same type. This procedure can be used to create the measurement list of all source/detector pairs within a given probe design.
 <br></br>
 <br></br>
+
 * **Adding anchor points, dummy optodes, and springs**.  
 After designing the 2D layout of the simple probe, we need to guide AtlasViewer on where to put the probe on the head using anchor points, dummy optodes, and springs. Please see the following steps:  
 
