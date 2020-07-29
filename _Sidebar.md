@@ -1,4 +1,5 @@
 * [Overview](https://github.com/BUNPC/AtlasViewer/wiki)  
 * [Download and Installation](https://github.com/BUNPC/AtlasViewer/wiki/Download-and-Installation)  
 * [GUI](https://github.com/BUNPC/AtlasViewer/wiki/GUI)
+* [NinjaCap Design](https://github.com/BUNPC/AtlasViewer/wiki/NinjaCap-Design)
 * [Tutorial Videos](https://github.com/BUNPC/AtlasViewer/wiki/Tutorial-Videos)
