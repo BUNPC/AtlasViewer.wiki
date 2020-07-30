@@ -1,5 +1,5 @@
 
-1. Create your "probe.SD" using the newest AtlasViewer GUI (ver. May2020 or newer).
+# Create your "probe.SD" using the newest AtlasViewer GUI (ver. May2020 or newer).
 
 Follow the typical process to generate a probe with the AtlasViewer SDgui. Then, for each source, detector AND dummy optode, select the Grommet Type of that optode. The Grommet Type is an identifier that is used in the cap generation to place the desired element (holder, grommet, …) at the position of the corresponding optode. Selecting the type “#NONE” will skip the placement of a holder/ an element for this optode. You can assign any Grommet Type identifier to any optode (source, detector, and dummy optodes)!
 
