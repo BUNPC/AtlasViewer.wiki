@@ -5,7 +5,7 @@ Follow the typical process to generate a probe with the AtlasViewer SDgui. Then,
 
 ![grommetType](https://user-images.githubusercontent.com/55856917/88954763-dcbc9680-d268-11ea-8261-b9cd409a3c57.png)
 
-<img src="images/GrommetTypes.png" width="800">
+<img src="images/GrommetTypes.png" width="750">
 
 Please note for Short Separation (SS) channels: Depending on the type of grommet you choose, short separation channels (holes for a SS fiber) are typically already included. In your SD probe layout, you might have added dedicated SS optodes. If you did, just give those a “#NONE” ID to skip the placement of a dedicated element at the SS optode location.
 
