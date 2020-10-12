@@ -5,7 +5,8 @@ The atlas can be registered to a specific head size using the menu item “**Too
 <img src="images/Digpts/Reg2HeadSize.png" width="250">
 <br></br>
 <br></br>
-This will cause a dialog box (see the following figure) to open up and ask for head circumference, distance from nasion (Nz) to inion (Iz), and distance from left auricular (A1) to right auricular (A2) as measured along the scalp surface of the subject using a tape measure in centimeter units. 
+This will cause a dialog box (see the following figure) to open up and ask for head circumference, distance from nasion (Nz) to inion (Iz), and distance from left auricular (A1) to right auricular (A2) as measured along the scalp surface of the subject using a tape measure in centimeter units.
+AtlasViewer is also able to automatically read in head size data in the subject folder where it finds a file named "headsize.txt". More information could be found from [here](https://github.com/BUNPC/AtlasViewer/wiki/Registering-Atlas-to-Head-Size).
 <br></br>
 <br></br>
 <img src="images/Digpts/HeadSizePara.PNG" width="250">
