@@ -1,7 +1,3 @@
-# Download
-To download go to the [AtlasViewer home page](https://github.com/BUNPC/AtlasViewer) and click the green "**Clone or download**" button on the right. Then click "**Download ZIP**" right below the green button. Once you have downloaded the zip file, unzip it. 
-
-# Installation
 ## Installing and running AtlasViewer if you do NOT have MATLAB:
 ### Windows:
 * Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime environment are not supported!
