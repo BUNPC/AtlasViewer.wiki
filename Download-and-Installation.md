@@ -14,7 +14,8 @@
 * Go into the newly created atlasviewer_install folder and double click on the file setup.command. This should start the installation process. When it finishes you should see an AtlasViewer.command icon on your desktop.
 * You can now execute the AtlasViewer by double-clicking the AtlasViewer .command icon on the desktop.
 
-## Installing and running AtlasViewer if you have MATLAB:
+## Installing and running AtlasViewer from source in MATLAB:
+AtlasViewer is open-source MATLAB software and can easily be run from source with the MATLAB application.
 * Clone the repository via Git or via the the green "**Clone or download**" button on the right of the [AtlasViewer repository home page](https://github.com/BUNPC/AtlasViewer).
 * Open MATLAB and change the current folder to the AtlasViewer root folder that you downloaded. In the command window, type
 
