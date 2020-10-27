@@ -16,13 +16,7 @@ Note that the order does NOT matter in labeled but does matter in unlabeled. In 
 
 Then follow the following steps to register Atlas to head size:
 1. Open AtlasViewerGUI in each subject folder which has the head size measurements (headsize.txt). 
-2. Register flat probe to head surface.
-<br></br>
-<br></br>
-<img src="images/HeadSize/RegisterProbe2HeadSurface.png" width="800">
-<br></br>
-<br></br>
-3. Go to Tools --> Register Atlas to Head Size. 
+2. Go to Tools --> Register Atlas to Head Size. 
 <br></br>
 <br></br>
 <img src="images/HeadSize/RegisterAtlas2HeadSize.png" width="800">
