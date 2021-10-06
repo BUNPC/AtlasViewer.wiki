@@ -1,5 +1,5 @@
 1. [Designing Source-Detector Geometry](https://github.com/BUNPC/AtlasViewer/wiki/Designing-Source-Detector-Geometry)
-2. Designing 3D Source Detector Geometry in AtlasViewer](https://github.com/BUNPC/AtlasViewer/wiki/Designing-3D-Source-Detector-Geometry-in-AtlasViewer)
+2. [Designing 3D Source Detector Geometry in AtlasViewer](https://github.com/BUNPC/AtlasViewer/wiki/Designing-3D-Source-Detector-Geometry-in-AtlasViewer)
 3. [Registering Probe to Head Surface](https://github.com/BUNPC/AtlasViewer/wiki/Registering-Probe-to-Head-Surface)
 4. [Getting MNI coordinates of Probe Projection to Cortex](https://github.com/BUNPC/AtlasViewer/wiki/Getting-MNI-coordinates-of-Probe-Projection-to-Cortex)
 5. [Importing Subject-Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
