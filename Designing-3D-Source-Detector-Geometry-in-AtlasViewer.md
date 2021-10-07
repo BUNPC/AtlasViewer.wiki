@@ -48,7 +48,80 @@
 * If the spring color is black, then optodes are close to specified distance otherwise they are not.
 Insert color coding system here*
 * We are almost ready to register probe to surface to move optodes to desired locations.
-* For historical reasons, we need to assign at least 3 optodes to anchor points. 
+* we need to assign at least 2 optodes to anchor points to avoid ambiguity in registration.  
+
+## Assign optodes to anchor points
+* To assign an anchor point to an optode select Edit Optode radio button and left click near the optode for which  anchor points needs to be assigned. 
+* After selecting the optode, enter Anchor point label in the Anchor point edit box. This will assign anchor point to the optode.
+* In this probe, we assign source 1 to Cz refpoint as we want to fix source1 to Cz. Other two anchor points assigned to 2 dummy nodes that added at CPz and FCz.
+
+{ image here }
+
+* Here optode 8 and 9 are dummy optodes. Also, a spring connection added between optode 8 and 2, optode 3 and 9 to align 8, 2,1,3, and 9 close to straight line. 
+
+## Register probe to Surface
+
+* Press Register Probe To Surface push button to register probe to the surface.
+* Optodes after registration moved closed to the desired distances.
+
+{ image here }
+
+## Remove an Optode
+
+* To remove an optode, select Remove Optode radio button on Create/Edit Probe panel. 
+{ image here }
+
+* Then left click with in 10 mm of the optode which you want to remove. If there are multiple optodes with 10mm then it will select nearest optode to the left-click location. A pop-up question dialog will appear to confirm if you really want to delete the selected optode. This pop-up window will display will give you information about which optode is going to be deleted. 
+{ image here }
+* This will remove the Source optode number 20, and all spring and measurement connections associated with the optode.
+* If there are no optodes with in 10mm of the selected location, then nothing happens.
+
+## Edit wavelengths for measurement list
+* This can be done using Lamdas edit box in Create/Edit Probe 
+{ image here }
+* Editing Lambdas edit box will update measurement list. It will create/delete measurement list for each wavelength
+
+## Spring List Dist and Measurement List Dist
+* Spring List Dist and Measuement List Dist can be edited using below edit boxes
+{ image here }
+* Editing Spring List Dist will affect next adding optodes. It doesn’t affect previously added spring list.
+
+* Editing Measurement List Dist  will give two options. 
+{ image here }
+* If you choose No, it will affect only new optodes. 
+* If you choose Yes, it will create new measurement list between sources and detectors within the distance specified  in Measurement List Dist Edit box. Before doing that it will give below options.
+* It will give option to add measurement list that already not present within the specified distance. If you choose to add new measurement list it will add this new measurement list and also adds spring list for this new measurement list that are with in specified distance in Spring List Dist edit box.
+{ image here }
+* It will give option to delete measurement list that already present  but outside the specified distance. Deleting this measurement list will not affect spring list.
+{ image here }
+
+## Register Probe to surface
+* After making changes to the probe use Register Probe to Surface button to register probe to the surface. This will automatically save the probe.
+* If probe is not registered and saved, then Click “Register Probe to surface to save the probe” message will be displayed on top right corner of the GUI as shown below.
+
+{ image here }
+
+{ example probe images here }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
