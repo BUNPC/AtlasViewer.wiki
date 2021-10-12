@@ -3,7 +3,7 @@
 * To design a new probe, open AtlasViewer in an empty folder.
 * Then in AtlasViewer, go to Tools > Probe > Create/Edit. Create/Edit panel will replace Image Display panel. Tools available in this panel will be used to create/edit a probe.
 
-<img src="images/ProbeDesign3D/select_probe_design.png" width="800">
+[[/images/ProbeDesign3D/Presentation1/select_probe_design.png|ALT TEXT]]
 
 ## Adding Optodes
 
