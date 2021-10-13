@@ -26,7 +26,7 @@
 * To edit measurement/spring list for an optode, select Edit Optode radio button on the Create/Edit Probe panel
 * Then left click near an optode for which you want to edit this lists. This will display Edit Optode panel like below.
 
-[[/images/ProbeDesign3D/editMeaslistMessage1.PNG]]
+[[/images/ProbeDesign3D/editSpringMeasList1.PNG]]
 
 * In Edit Optode panel, we can toggle between Spring List and Meas List radio buttons. 
 * Distance column in the table is editable, so we can edit distance the distance between the optodes to desired distance.
@@ -34,7 +34,7 @@
 * Select All Optodes check box to see all measurement/sping list.
 * It is useful to see all measurement/sping list when the probe is small but once probe has large measurement/sping list then visualizing for selected optode is useful.
 
-[[/images/ProbeDesign3D/editMeaslistMessage2.PNG]]
+[[/images/ProbeDesign3D/editSpringMeasList2.PNG]]
 
 * Above image is displaying spring connections between all optodes. There are some unnecessary spring connections between some optodes (ex. Between 6 and 5, 6 and 2, 7 and 2 etc) and need to maintain 17mm distance between neighboring optodes for this probe.
 
@@ -42,7 +42,7 @@
 * Left click near first optode, the GUI will display spring/measurement list for the selected optode. Then right click near the optode for which spring/measurement connection needs to be deleted/added.
 * This will remove if there is already connection between optodes otherwise it will cerate a connection between optodes.
 
-[[/images/ProbeDesign3D/editMeaslistMessage3.PNG]]
+[[/images/ProbeDesign3D/editSpringMeasList3.PNG]]
 
 * This image after removing unnecessary optodes and editing the distance between optodes to 17mm.
 * If the spring color is black, then optodes are close to specified distance otherwise they are not.
@@ -87,21 +87,21 @@ Insert color coding system here*
 * Editing Spring List Dist will affect next adding optodes. It doesn’t affect previously added spring list.
 
 * Editing Measurement List Dist  will give two options. 
-[[/images/ProbeDesign3D/springMeasListEditbox.PNG]]
+[[/images/ProbeDesign3D/editMeaslistMessage1.PNG]]
 * If you choose No, it will affect only new optodes. 
 * If you choose Yes, it will create new measurement list between sources and detectors within the distance specified  in Measurement List Dist Edit box. Before doing that it will give below options.
 * It will give option to add measurement list that already not present within the specified distance. If you choose to add new measurement list it will add this new measurement list and also adds spring list for this new measurement list that are with in specified distance in Spring List Dist edit box.
-{ image here }
+[[/images/ProbeDesign3D/editMeaslistMessage2.PNG]]
 * It will give option to delete measurement list that already present  but outside the specified distance. Deleting this measurement list will not affect spring list.
-{ image here }
+[[/images/ProbeDesign3D/editMeaslistMessage3.PNG]]
 
 ## Register Probe to surface
 * After making changes to the probe use Register Probe to Surface button to register probe to the surface. This will automatically save the probe.
 * If probe is not registered and saved, then Click “Register Probe to surface to save the probe” message will be displayed on top right corner of the GUI as shown below.
 
-{ image here }
+[[/images/ProbeDesign3D/registerProbeToSurfaceMessage.PNG]]
 
-{ example probe images here }
+[[/images/ProbeDesign3D/designExample.PNG]]
 
 
 
