@@ -1,17 +1,16 @@
 ## Installing and running AtlasViewer if you do NOT have MATLAB:
 ### Windows:
 * Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Windows from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime environment are not supported!
-* Download the latest [AtlasViewer release](https://github.com/BUNPC/AtlasViewer/releases) release from GitHub. Be sure to download the .zip file that matches your platform!
+* Download the latest release for Windows, atlasviewer_install_v2_16_0_win_R2017b.zip [AtlasViewer release](https://github.com/BUNPC/AtlasViewer/releases) release from GitHub. 
 * Navigate to the AtlasViewer root folder you have just downloaded.
-* Go into the Install folder and find and unzip the file atlasviewer_install_win.zip. Please make sure that the unzipped folder is called “atlasviewer_install”. If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file.
-* Go into the newly created atlasviewer_install folder and double click on the file setup.bat. This should start the installation process. When it finishes you should see an AtlasViewer icon on your Desktop.
+* Go into the Install folder and find and unzip atlasviewer_install_v2_16_0_win_R2017b.zip. 
+* Go into the newly unzipped atlasviewer_install folder and double click on the file setup.bat. This should start the installation process. When it finishes you should see an AtlasViewer icon on your Desktop.
 * You can now execute AtlasViewer by double-clicking the AtlasViewer icon on the desktop.
 ### Mac:
 * Download and install the 64-bit MATLAB Runtime R2017b (9.3) for Mac from the [Mathworks website](https://www.mathworks.com/products/compiler/matlab-runtime.html). Other versions of the MATLAB Runtime environment are not supported!
-* Download the latest [AtlasViewer release](https://github.com/BUNPC/AtlasViewer/releases) release from GitHub. Be sure to download the .zip file that matches your platform!
-* In Finder, navigate to the AtlasViewer root folder you have just downloaded.
-* Go into the Install folder and find and unzip the file atlasviewer_install_mac.zip. Please make sure that the unzipped folder is called “atlasviewer_install”. If this folder already existed because of an older version, then you must rename that folder before unzipping this new install file. 
-* Go into the newly created atlasviewer_install folder and double click on the file setup.command. This should start the installation process. When it finishes you should see an AtlasViewer.command icon on your desktop.
+* Download the latest release for Windows, atlasviewer_install_v2_16_0_mac_R2017b.zip [AtlasViewer release](https://github.com/BUNPC/AtlasViewer/releases) release from GitHub. 
+* In Finder, navigate to folder containing the downloaded zip file and double click on it to unzip it.
+* Go into the newly unzipped atlasviewer_install folder and double click on the file setup.command. This should start the installation process. When it finishes you should see an AtlasViewer icon on your Desktop.
 * You can now execute the AtlasViewer by double-clicking the AtlasViewer .command icon on the desktop.
 
 ## Installing and running AtlasViewer from source in MATLAB:
