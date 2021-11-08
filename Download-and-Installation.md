@@ -22,6 +22,7 @@ You will need administrator privileges on the Mac you are using to do this. If y
 * Go into the newly unzipped atlasviewer_install folder and **double click on the file setup.command** (DO NOT click on setup with the matlab icon). This should start the installation process. When it finishes you should see an AtlasViewer icon on your Desktop.
 * You can now execute the AtlasViewer by double-clicking the AtlasViewer.command shortcut on the Desktop.
 
+
 ## Installing and running AtlasViewer from source in MATLAB:
 AtlasViewer is open-source MATLAB software and can easily be run from source with the MATLAB application. It is highly recommended that you use MATLAB version R2017b because some AtlasViewer display features do not work as well in later MATLAB version. 
 * Download the latest AtlasViewer source release, **atlasviewer_install_v2_16_0_src.zip** [AtlasViewer release](https://github.com/BUNPC/AtlasViewer/releases). 
@@ -30,7 +31,7 @@ AtlasViewer is open-source MATLAB software and can easily be run from source wit
 
 <pre> >> setpaths</pre>
 
-This will set all the required Matlab search paths for AtlasViewer. Note: this step is required each time the MATLAB application is closed and restarted. (That is, this step needs to be done only once in an ongoing MATLAB session.)
+This will set all the required Matlab search paths for AtlasViewer.    NOTE: This step is required once for in a single MATLAB session. \
 
 At this point you should be ready to start AtlasViewer from the MATLAB command window by running 
 <pre> >> AtlasViewerGUI</pre>
