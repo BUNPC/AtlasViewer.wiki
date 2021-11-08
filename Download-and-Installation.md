@@ -31,7 +31,7 @@ AtlasViewer is open-source MATLAB software and can easily be run from source wit
 
 <pre> >> setpaths</pre>
 
-This will set all the required Matlab search paths for AtlasViewer.    NOTE: This step is required once for in a single MATLAB session.
+This will set all the required Matlab search paths for AtlasViewer.    NOTE: This step is required only once in a single MATLAB session.
 
 At this point you should be ready to start AtlasViewer from the MATLAB command window by running 
 <pre> >> AtlasViewerGUI</pre>
