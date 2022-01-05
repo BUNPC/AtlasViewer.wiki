@@ -86,4 +86,4 @@ EXAMPLE:
     [eeg_curves, err] = calcRefpts1(surf, Nz, Iz, RPA, LPA, Cz, stepsizes);
 
 
-
+For documentation on how to generate new EEG reference points please refer to the wiki section [Importing Subject Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
