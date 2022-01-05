@@ -1,4 +1,6 @@
-The function used to calculate EEG points in AtlasViewer is
+For documentation on generating new EEG reference points using the AtlasViewer GUI please refer to the wiki section [Importing Subject Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
+
+To generate EEG using a standalone script, use the function in AtlasViewer repo 
 
     Refpts / calcRefpts1.m
 
@@ -86,4 +88,4 @@ EXAMPLE:
     [eeg_curves, err] = calcRefpts1(surf, Nz, Iz, RPA, LPA, Cz, stepsizes);
 
 
-For documentation on how to generate new EEG reference points please refer to the wiki section [Importing Subject Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
+
