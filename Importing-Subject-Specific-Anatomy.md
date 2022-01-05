@@ -46,6 +46,7 @@ NOTE: AtlasViewer can detect the presence of an already generated segmentation f
 <img src="images/ImportMRI/AfterImport.png" width="600">
 <br></br>
 <br></br>
+NOTE also that you can launch the FindRefptsGUI dialog, re-select the 5 landmarks and regenerate the EEG 10-5 points through the menu Tools --> Reference Points --> Find Nz, Iz, RPA, LPA, Cz
 <br></br>
 <br></br>
 **6.**  The Find Ref Points GUI displays in red text R and L markings indicating which side of the head is left and which is right based on the direction cosines from the NIFTI headers, as shown in the following figure.
