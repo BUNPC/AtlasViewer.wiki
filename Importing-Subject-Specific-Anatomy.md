@@ -10,12 +10,16 @@ The importing process of subject anatomy also creates surface meshes for the hea
 Lastly this process allows the user to select basic EEG reference points, Nz, Iz, LPA, RPA, Cz after which it offers to calculate all the EEG reference points, that is the 10-5 system.
 
 ### Step-by-Step Instructions with an example:  
-1. Open AtlasViewer in the subject folder where the subject-specific anatomical files are stored.  
-2. Select the **File menu --> Import MRI Anatomy**. 
+**1.** Open AtlasViewer in the subject folder where the subject-specific anatomical files are stored.  
+<br></br>
+<br></br>
+**2.** Select the **File menu --> Import MRI Anatomy**. 
+<br></br>
 <br></br>
 <img src="images/ImportMRI/ImportMRI.png" width="900">
 <br></br>
-3. The ImportMriAnatomy pop-up window will appear as shown below.
+<br></br>
+**3.** The ImportMriAnatomy pop-up window will appear as shown below.
 <br></br>
 <img src="images/ImportMRI/AnatomicalSettings.png" width="600">
 <br></br>
@@ -28,37 +32,35 @@ The example in the following figures shows the file selections for a child subje
 <img src="images/ImportMRI/AnatomicalSettings2.png" width="600">
 <br></br>
 <br></br>
-4. When satisfied with the file selections, click the SUBMIT button to start the import process.
+**4.** When satisfied with the file selections, click the SUBMIT button to start the import process.
 
 NOTE: AtlasViewer can detect the presence of an already generated segmentation file in the subject folder and skip the assembly part. For instance, if you have your own segmented volume (hseg.nii or hseg.mgz) which was generated outside of AtlasViewer. In this case, ImportMriAnatomy GUI will fill in the 'segmented head' field if it finds a file named hseg.nii or hseg.mgz in the subject folder. If your segmented volume is named something else, then you have to fill in the 'segmented head' field manually. Lastly, to make sure that only your own segmentation file is used in the generation of all graphics components then leave all other fields blank.  
-
-5. After the anatomical files for AtlasViewer are generated, AtlasViewer asks if the user wants to select the basic reference points Nz, Iz, LPA, RPA, and Cz. It brings up the **Find Refpts GUI** if the user clicks OK (instead of Cancel).
+<br></br>
+<br></br>
+**5.** After the anatomical files for AtlasViewer are generated, AtlasViewer asks if the user wants to select the basic reference points Nz, Iz, LPA, RPA, and Cz. It brings up the **Find Refpts GUI** if the user clicks OK (instead of Cancel).
 <br></br>
 <img src="images/ImportMRI/AfterImport.png" width="600">
 <br></br>
 <br></br>
-
-6. The Find Ref Points GUI displays in red text R and L markings indicating which side of the head is left and which is right based on the direction cosines from the NIFTI headers, as shown in the following figure.
+**6.** The Find Ref Points GUI displays in red text R and L markings indicating which side of the head is left and which is right based on the direction cosines from the NIFTI headers, as shown in the following figure.
 <br></br>
 <img src="images/ImportMRI/FindRefptsGUI.PNG" width="800">
 <br></br>
 NOTE: The R and L markings indicate the subject actual left and right sides even if they appear reversed. The left and right might appear reversed because the surface is displayed in Find Ref Points GUI as is, with no modification to the coordinates to correct for some MRI volumes' mirror-image displays (in Matlab). Different MRI-processing tools (e.g, SPM, Freesurfer, Afni, etc) output different head orientations. Some appear as a mirror image - when displayed in Matlab's right-handed coordinate system - some appear as non-mirror-image. It all depends on the volume's specific orientation.
 BUT once the user finishes selecting the reference points in Find Ref Points GUI, AtlasViewer does correct for mirror image in the main GUI and always displays it as a non-mirror image.  
-
 <br></br>
-7. Use the rotate and zoom buttons in the bottom control panel to position the head conveniently for selecting each reference point. Use the mouse to click on a head location and the upper control panel buttons to tell the GUI which one of the 5 reference points it is. The button turns green and the button name changes from Select <refpt> to Reselect <refpt>, which means you can reposition the reference point if you're not satisfied with your initial location, and click the button for the same ref point again.
+<br></br>
+**7.** Use the rotate and zoom buttons in the bottom control panel to position the head conveniently for selecting each reference point. Use the mouse to click on a head location and the upper control panel buttons to tell the GUI which one of the 5 reference points it is. The button turns green and the button name changes from Select <refpt> to Reselect <refpt>, which means you can reposition the reference point if you're not satisfied with your initial location, and click the button for the same ref point again.
 <br></br>
 <img src="images/ImportMRI/SelectRefPoints.png" width="800">
 <br></br>
 <br></br>
-
-8. When all 5 reference points have been selected, click DONE to save as in the figure below.
+**8.** When all 5 reference points have been selected, click DONE to save as in the figure below.
 <br></br>
 <img src="images/ImportMRI/FiveRefPoints.PNG" width="800">
 <br></br>
 <br></br>
-
-9. After clicking DONE, a pop-up window will appear and ask if you want to generate the EEG 10-5 reference points. Click OK to generate 10-5 reference points.
+**9.** After clicking DONE, a pop-up window will appear and ask if you want to generate the EEG 10-5 reference points. Click OK to generate 10-5 reference points.
 <br></br>
 <img src="images/ImportMRI/CalculateRefPoints.png" width="250">
 <br></br>
