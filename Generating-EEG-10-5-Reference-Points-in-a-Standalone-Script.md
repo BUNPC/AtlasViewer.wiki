@@ -1,4 +1,4 @@
-******** The function used to calculate EEG points in AtlasViewer is
+The function used to calculate EEG points in AtlasViewer is
 
     Refpts / calcRefpts1.m
 
