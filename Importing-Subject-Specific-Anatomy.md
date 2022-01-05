@@ -46,7 +46,10 @@ NOTE: AtlasViewer can detect the presence of an already generated segmentation f
 <img src="images/ImportMRI/AfterImport.png" width="600">
 <br></br>
 <br></br>
-**6.** The Find Ref Points GUI displays in red text R and L markings indicating which side of the head is left and which is right based on the direction cosines from the NIFTI headers, as shown in the following figure.
+<br></br>
+<br></br>
+**6.**  The Find Ref Points GUI displays in red text R and L markings indicating which side of the head is left and which is right based on the direction cosines from the NIFTI headers, as shown in the following figure.
+<br></br>
 <br></br>
 <img src="images/ImportMRI/FindRefptsGUI.PNG" width="800">
 <br></br>
