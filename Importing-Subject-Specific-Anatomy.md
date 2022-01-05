@@ -38,7 +38,10 @@ The example in the following figures shows the file selections for a child subje
 NOTE: AtlasViewer can detect the presence of an already generated segmentation file in the subject folder and skip the assembly part. For instance, if you have your own segmented volume (hseg.nii or hseg.mgz) which was generated outside of AtlasViewer. In this case, ImportMriAnatomy GUI will fill in the 'segmented head' field if it finds a file named hseg.nii or hseg.mgz in the subject folder. If your segmented volume is named something else, then you have to fill in the 'segmented head' field manually. Lastly, to make sure that only your own segmentation file is used in the generation of all graphics components then leave all other fields blank.  
 <br></br>
 <br></br>
+<br></br>
+<br></br>
 **5.** After the anatomical files for AtlasViewer are generated, AtlasViewer asks if the user wants to select the basic reference points Nz, Iz, LPA, RPA, and Cz. It brings up the **Find Refpts GUI** if the user clicks OK (instead of Cancel).
+<br></br>
 <br></br>
 <img src="images/ImportMRI/AfterImport.png" width="600">
 <br></br>
