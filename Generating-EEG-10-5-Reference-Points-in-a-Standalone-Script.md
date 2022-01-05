@@ -1,4 +1,4 @@
-For documentation on generating new EEG reference points using the AtlasViewer GUI please refer to the wiki section [Importing Subject Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
+For documentation on generating new EEG reference points using the AtlasViewer GUI please refer to section in the wiki chapter [Importing Subject Specific Anatomy](https://github.com/BUNPC/AtlasViewer/wiki/Importing-Subject-Specific-Anatomy)
 
 To generate EEG using a standalone script, use the function in AtlasViewer repo 
 
