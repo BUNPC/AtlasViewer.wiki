@@ -21,6 +21,7 @@ Lastly this process allows the user to select basic EEG reference points, Nz, Iz
 <br></br>
 **3.** The ImportMriAnatomy pop-up window will appear as shown below.
 <br></br>
+<br></br>
 <img src="images/ImportMRI/AnatomicalSettings.png" width="600">
 <br></br>
 After the File menu selection, AtlasViewer looks for NIFTI (usually with a .nii extension) or MGH (usually with a .mgz or .mgh extenstion) files and brain surface meshes in the subject folder which it thinks corresponds to components in AtlasViewer and brings up the ImportMriAnatomy GUI. This GUI shows all the files it found and which files it thinks it corresponds to which component. It leaves blank all components for which it didn't find anything. The user is given the option to fill in the name if they know of a file that is not recognized by AtlasViewer.  
@@ -32,7 +33,7 @@ The example in the following figures shows the file selections for a child subje
 <img src="images/ImportMRI/AnatomicalSettings2.png" width="600">
 <br></br>
 <br></br>
-**4.** When satisfied with the file selections, click the SUBMIT button to start the import process.
+**4.**  When satisfied with the file selections, click the SUBMIT button to start the import process.
 
 NOTE: AtlasViewer can detect the presence of an already generated segmentation file in the subject folder and skip the assembly part. For instance, if you have your own segmented volume (hseg.nii or hseg.mgz) which was generated outside of AtlasViewer. In this case, ImportMriAnatomy GUI will fill in the 'segmented head' field if it finds a file named hseg.nii or hseg.mgz in the subject folder. If your segmented volume is named something else, then you have to fill in the 'segmented head' field manually. Lastly, to make sure that only your own segmentation file is used in the generation of all graphics components then leave all other fields blank.  
 <br></br>
