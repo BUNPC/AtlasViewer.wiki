@@ -2,7 +2,7 @@ The function used to calculate EEG points in AtlasViewer is
 
     Refpts / calcRefpts1.m
 
-All the supporting functions are also under Refpts folder. The function inputs/outputs look like this
+All the supporting functions are also under Refpts folder. The function syntax looks like this
 
      [eeg_curves, err] = calcRefpts1(mesh, Nz, Iz, RPA, LPA, Czi, stepsizes);
 
