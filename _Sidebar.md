@@ -3,3 +3,4 @@
 * [GUI](https://github.com/BUNPC/AtlasViewer/wiki/GUI)
 * [NinjaCap Design](https://github.com/BUNPC/AtlasViewer/wiki/NinjaCap-Design)
 * [Tutorial Videos](https://github.com/BUNPC/AtlasViewer/wiki/Tutorial-Videos)
+* [Generating EEG 10-5 Reference Points in a Standalone Script] (https://github.com/BUNPC/AtlasViewer/wiki/Generating-EEG-10-5-Reference-Points-in-a-Standalone-Script)
