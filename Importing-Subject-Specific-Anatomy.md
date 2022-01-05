@@ -10,16 +10,16 @@ The importing process of subject anatomy also creates surface meshes for the hea
 Lastly this process allows the user to select basic EEG reference points, Nz, Iz, LPA, RPA, Cz after which it offers to calculate all the EEG reference points, that is the 10-5 system.
 
 ### Step-by-Step Instructions with an example:  
-**1.** Open AtlasViewer in the subject folder where the subject-specific anatomical files are stored.  
+**1.**  Open AtlasViewer in the subject folder where the subject-specific anatomical files are stored.  
 <br></br>
 <br></br>
-**2.** Select the **File menu --> Import MRI Anatomy**. 
+**2.**  Select the **File menu --> Import MRI Anatomy**. 
 <br></br>
 <br></br>
 <img src="images/ImportMRI/ImportMRI.png" width="900">
 <br></br>
 <br></br>
-**3.** The ImportMriAnatomy pop-up window will appear as shown below.
+**3.**  The ImportMriAnatomy pop-up window will appear as shown below.
 <br></br>
 <br></br>
 <img src="images/ImportMRI/AnatomicalSettings.png" width="600">
@@ -40,7 +40,7 @@ NOTE: AtlasViewer can detect the presence of an already generated segmentation f
 <br></br>
 <br></br>
 <br></br>
-**5.** After the anatomical files for AtlasViewer are generated, AtlasViewer asks if the user wants to select the basic reference points Nz, Iz, LPA, RPA, and Cz. It brings up the **Find Refpts GUI** if the user clicks OK (instead of Cancel).
+**5.**  After the anatomical files for AtlasViewer are generated, AtlasViewer asks if the user wants to select the basic reference points Nz, Iz, LPA, RPA, and Cz. It brings up the **Find Refpts GUI** if the user clicks OK (instead of Cancel).
 <br></br>
 <br></br>
 <img src="images/ImportMRI/AfterImport.png" width="600">
@@ -54,17 +54,20 @@ NOTE: The R and L markings indicate the subject actual left and right sides even
 BUT once the user finishes selecting the reference points in Find Ref Points GUI, AtlasViewer does correct for mirror image in the main GUI and always displays it as a non-mirror image.  
 <br></br>
 <br></br>
-**7.** Use the rotate and zoom buttons in the bottom control panel to position the head conveniently for selecting each reference point. Use the mouse to click on a head location and the upper control panel buttons to tell the GUI which one of the 5 reference points it is. The button turns green and the button name changes from Select <refpt> to Reselect <refpt>, which means you can reposition the reference point if you're not satisfied with your initial location, and click the button for the same ref point again.
+**7.**  Use the rotate and zoom buttons in the bottom control panel to position the head conveniently for selecting each reference point. Use the mouse to click on a head location and the upper control panel buttons to tell the GUI which one of the 5 reference points it is. The button turns green and the button name changes from Select <refpt> to Reselect <refpt>, which means you can reposition the reference point if you're not satisfied with your initial location, and click the button for the same ref point again.
+<br></br>
 <br></br>
 <img src="images/ImportMRI/SelectRefPoints.png" width="800">
 <br></br>
 <br></br>
-**8.** When all 5 reference points have been selected, click DONE to save as in the figure below.
+**8.**  When all 5 reference points have been selected, click DONE to save as in the figure below.
+<br></br>
 <br></br>
 <img src="images/ImportMRI/FiveRefPoints.PNG" width="800">
 <br></br>
 <br></br>
-**9.** After clicking DONE, a pop-up window will appear and ask if you want to generate the EEG 10-5 reference points. Click OK to generate 10-5 reference points.
+**9.**  After clicking DONE, a pop-up window will appear and ask if you want to generate the EEG 10-5 reference points. Click OK to generate 10-5 reference points.
+<br></br>
 <br></br>
 <img src="images/ImportMRI/CalculateRefPoints.png" width="250">
 <br></br>
