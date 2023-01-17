@@ -3,6 +3,11 @@
 
 To generate ninjaCaps, appropriate grommet type needs to be added to the probe SD file. 
 
+If you are designing a probe with AtlasViewer 3D probe design tool then while adding the optode select appropriate grommet type.
+
+If you didn't add grommet type while adding the probe then you can select using the edit optode radio button and switch grommet type with grommet type dropdown menu.
+
+
 Follow the typical process to generate a probe with the AtlasViewer SDgui. Then, for each source, detector AND dummy optode, select the Grommet Type of that optode. The Grommet Type is an identifier that is used in the cap generation to place the desired element (holder, grommet, …) at the position of the corresponding optode. Selecting the type “#NONE” will skip the placement of a holder/ an element for this optode. You can assign any Grommet Type identifier to any optode (source, detector, and dummy optodes)!  
 Please see the table below for grommet codes and [this link](https://github.com/BUNPC/AtlasViewer/wiki/Grommet-Type) for more details.
 
